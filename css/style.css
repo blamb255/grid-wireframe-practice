@@ -1,0 +1,54 @@
+body {
+    background-color: #d3d3d3;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 375px;
+    display: grid;
+    gap: 15px;
+}
+
+header {
+    background: purple;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.aside-top,
+.aside-bottom {
+    background: #1e88c8;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+main {
+    background: #2ecc71;
+    padding: 20px;
+    border-radius: 8px;
+    display: grid;
+    gap: 20px;
+}
+
+.column {
+    background: deeppink;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+footer {
+    background: orange;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
