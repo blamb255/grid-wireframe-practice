@@ -1,8 +1,8 @@
 body {
-    background-color: #d3d3d3;
+    background-color: lightgray;
+    padding: 20px;
     display: flex;
     justify-content: center;
-    padding: 20px;
 }
 
 .container {
@@ -51,4 +51,34 @@ footer {
     text-align: center;
     padding: 20px;
     border-radius: 8px;
+}
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+    .container {
+        max-width: 1200px;
+        grid-template-columns: 1fr 2fr 1fr;
+    }
+
+    header {
+        grid-column: 1 / 4;
+    }
+
+    .aside-top {
+        grid-column: 1;
+    }
+
+    main {
+        grid-column: 2;
+        grid-template-columns: 1fr 1fr 1fr;
+        align-items: end;
+    }
+
+    .aside-bottom {
+        grid-column: 3;
+    }
+
+    footer {
+        grid-column: 1 / 4;
+    }
 }
